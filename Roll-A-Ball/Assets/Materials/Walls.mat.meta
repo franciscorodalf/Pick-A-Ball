@@ -1,5 +1,7 @@
 fileFormatVersion: 2
 guid: cd43a815f4de5437d9ffb0390fee6540
+labels:
+- UnityAI
 NativeFormatImporter:
   externalObjects: {}
   mainObjectFileID: 2100000

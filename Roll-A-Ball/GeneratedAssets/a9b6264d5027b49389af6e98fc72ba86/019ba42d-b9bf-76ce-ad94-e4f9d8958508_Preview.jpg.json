@@ -1,0 +1,11 @@
+{
+    "asset": "a9b6264d5027b49389af6e98fc72ba86",
+    "fileName": "019ba42d-b9bf-76ce-ad94-e4f9d8958508_Preview.jpg",
+    "prompt": "Grass con trozos de tierra",
+    "negativePrompt": "",
+    "model": "1a149e0e-3482-46a2-be9b-de997b8829fb",
+    "modelName": "Realistic Textures 3.0",
+    "customSeed": 2029835893,
+    "w3CTraceId": "f4dc0e441682aa679d051c093db842ee",
+    "refinementMode": "Generation"
+}

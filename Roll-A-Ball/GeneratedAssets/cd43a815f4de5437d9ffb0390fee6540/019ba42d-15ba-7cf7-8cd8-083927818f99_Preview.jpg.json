@@ -1,0 +1,11 @@
+{
+    "asset": "cd43a815f4de5437d9ffb0390fee6540",
+    "fileName": "019ba42d-15ba-7cf7-8cd8-083927818f99_Preview.jpg",
+    "prompt": "muro de ladrillos",
+    "negativePrompt": "",
+    "model": "dbb35e61-f5e2-4e71-a7af-b563ed9472ed",
+    "modelName": "Hand Painted Textures 2.0",
+    "customSeed": 1553455376,
+    "w3CTraceId": "4d33ce813fc270b21a3e0534d646bc3f",
+    "refinementMode": "Generation"
+}

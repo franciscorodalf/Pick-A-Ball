@@ -1,5 +1,7 @@
 # Roll-A-Ball
 
+![Juego](Roll-A-Ball/Resources/Juego.png)
+
 Un proyecto clásico de tutorial de Unity donde controlas una bola para recoger objetos.
 
 ## Descripción
